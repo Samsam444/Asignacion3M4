@@ -109,4 +109,5 @@ label{
     border: 3px dotted rgba(13, 100, 200, 0.9);
     background-color: rgb(255, 255, 255);
     border-radius: 10px;
+    cursor: crosshair;
 }
