@@ -1,7 +1,6 @@
 html{
     width: 100%;
     height: 100dvh;
-    overflow: hidden;
 }
 
 *{
@@ -26,20 +25,19 @@ body{
 
 #sec1{
     display: flex;
-    align-items: start;
+    align-items: center;
     gap: 10px;
     margin-top: 50px;
-    margin-left: 105px;
+    margin-left: 110px;
     background-color: rgb(183, 216, 252);
     width: 220px;
     height: 530px;
     border-radius:10px;
     border: 3px dotted rgba(13, 100, 200, 0.9);
-    z-index: 1;
 }
 h3{
     background-color: rgb(183, 216, 252);
-    margin-top: 40px;
+    margin-top: 30px;
     margin-left: 25px;
     margin-bottom: 20px;
     font-size: 20px;
@@ -52,15 +50,13 @@ h3{
     flex-direction: column;
     width: 190px;
     background-color: rgb(183, 216, 252);
-    object-fit: contain;
 }
 #herramientas{
     display: flex; 
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    background-color: rgb(183, 216, 252);
-    margin-top: 20px;
+    background-color: rgb(183, 216, 252);;
     padding: 5px;
 }
 label{
@@ -105,7 +101,7 @@ label{
 }
 #lienzo{
     margin-top: 5px;
-    margin-left: 50px;
+    margin-left: 30px;
     border: 3px dotted rgba(13, 100, 200, 0.9);
     background-color: rgb(255, 255, 255);
     border-radius: 10px;

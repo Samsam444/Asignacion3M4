@@ -19,6 +19,13 @@ lienzo.addEventListener("pointerup", () => {
     mouseDibujar = false;
     lapizContexto.beginPath();
 });
+lienzo.addEventListener("mouseenter", () => {
+    if(presionandoMouse){
+        mouseDibujar = true;
+        lapizContexto.beginPath();
+        lapizContexto.moveTo(evento.offsetX, evento.offsetY);
+    }
+})
 lienzo.addEventListener("pointerout", () => {
     mouseDibujar = false;
     lapizContexto.beginPath();
