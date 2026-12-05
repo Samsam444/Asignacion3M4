@@ -10,49 +10,23 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div>
-        <h1>Empecemos a dibujar!</h1>
+    <div id="titulo">
+        <h1>¡Empecemos a dibujar!</h1>
     </div>
-    <section>
-        <div><h3>Herramientas</h3></div>
-        <div class="containerh">
-        <div class="container-color">
-            <p>Color</p>
-            <div>
-                <summary>
-                    <button></button>
-                    <details>
-                        <button></button>
-                        <button></button>
-                        <button></button>
-                        <button></button>
-                        <button></button>
-                        <button></button>
-                    </details>
-                </summary>
+    <div id="sec1">
+        <div id="herramientas">
+            <h3>Herramientas:</h3>
+            <div id="menu">
+                <label for="color">Color:</label>
+                <input type="color" id="color" value="#000000">
+                <label for="grosor">Grosor:</label>
+                <input type="range" id="grosor" min="1" max="50" value="5">
+                <label for="borrar">Borrador:</label>
+                <button id="borrar">Borrar</button>
             </div>
         </div>
-        <div class="container-tamaño">
-            <p>Tamaño del pincel</p>
-            <div>
-                <button>+</button>
-                <span></span>
-                <button>-</button>
-            </div>
-        </div>
-        <div class="container-borra">
-            <p>Borrador</p>
-            <div>
-                <button></button>
-            </div>
-        </div>
-    </section>
-    <section>
-        <div><h3>Canvas</h3></div>
-        <div class="container-canva">
-            <canvas></canvas>
-        </div>
-    </section>
+            <canvas id="lienzo" width="1050" height="510"></canvas>
+    </div>
     <script src="./script.js"></script>
 </body>
 </html>
